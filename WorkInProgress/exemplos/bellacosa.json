@@ -1,0 +1,91 @@
+{
+  "schema": "bellacosa-manifest",
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-24",
+  "identity": {
+    "name": "Bellacosa Mainframe",
+    "publication": "El Jefe Midnight Lunch",
+    "author": "Vagner Renato Bellacosa",
+    "country": "BR",
+    "language": "pt-BR",
+    "languages": [
+      "pt-BR",
+      "en",
+      "es"
+    ],
+    "website": "https://eljefemidnightlunch.blogspot.com"
+  },
+  "author": {
+    "name": "Vagner Renato Bellacosa"
+  },
+  "technologies": {
+    "mainframe": [
+      "IBM Z",
+      "z/OS",
+      "CICS",
+      "Db2",
+      "IMS",
+      "VSAM",
+      "RACF",
+      "JES2",
+      "SDSF",
+      "TSO",
+      "ISPF",
+      "MQ",
+      "WLM",
+      "RMF",
+      "DFSORT",
+      "IDCAMS",
+      "Zowe",
+      "z/OS Connect"
+    ],
+    "languages": [
+      "COBOL",
+      "PL/I",
+      "REXX",
+      "JCL",
+      "Java",
+      "Python",
+      "PowerShell",
+      "JavaScript"
+    ]
+  },
+  "editorial": {
+    "series": [
+      "Um Cafe no Bellacosa Mainframe",
+      "Bellacosa Investigue",
+      "Operacao Domino",
+      "War Room",
+      "Arqueologia Computacional",
+      "Paradoxos da Civilizacao Digital",
+      "Laboratorio do Padawan COBOL",
+      "Bellacosa Anime",
+      "Historia da Virtualizacao"
+    ]
+  },
+  "plannedResources": [
+    {
+      "name": "courses",
+      "path": "/.well-known/courses.json"
+    },
+    {
+      "name": "simulators",
+      "path": "/.well-known/simulators.json"
+    },
+    {
+      "name": "config",
+      "path": "/.well-known/config.json"
+    },
+    {
+      "name": "warroom",
+      "path": "/.well-known/warroom.json"
+    },
+    {
+      "name": "mainframe",
+      "path": "/.well-known/mainframe.json"
+    }
+  ],
+  "metadata": {
+    "environment": "experimental"
+  }
+}
